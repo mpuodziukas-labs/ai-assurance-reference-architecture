@@ -2,7 +2,7 @@
 
 [![CI](https://github.com/mpuodziukas-labs/ai-assurance-reference-architecture/actions/workflows/ci.yml/badge.svg)](https://github.com/mpuodziukas-labs/ai-assurance-reference-architecture/actions/workflows/ci.yml)
 
-Proves: AI systems architecture. A reference design for shipping one LLM feature safely, composed from public repositories under `github.com/mpuodziukas-labs/`, with runnable checks on the parts that live in this repository.
+Shows: AI systems architecture. A reference design for shipping one LLM feature safely, composed from public repositories under `github.com/mpuodziukas-labs/`, with runnable checks on the parts that live in this repository.
 
 The design answers one question: for each way an LLM feature can hurt you (hostile input, planted instructions in documents, an unapproved tool call, data sent to the wrong destination, an invented number in an answer, a bad release, a tampered audit trail), which small, testable component stops it, and what does it do when it breaks?
 
@@ -85,7 +85,7 @@ python3 capacity/cost_model.py capacity/example.yaml
 
 - This is a design composed from the listed repositories. It is not a deployed system and has no production results. The description of each component comes from that repository's own README.
 - Prices in `capacity/example.yaml` are illustrative. Supply your own. Output numbers are only as good as your inputs.
-- The orchestrator uses mock agents. It proves the control logic (budgets, lane ownership, re-verification), not the quality of any real agent.
+- The orchestrator uses mock agents. It shows the control logic (budgets, lane ownership, re-verification), not the quality of any real agent.
 - No framework certification or legal compliance is claimed.
 
 ## Limitations
