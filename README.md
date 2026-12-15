@@ -57,6 +57,12 @@ flowchart LR
   end
 ```
 
+## Quickstart
+
+```sh
+make test
+```
+
 ## What is here
 
 - `ARCHITECTURE.md`: diagrams for the request path, the release path and one tool call; eight trust boundaries; one table mapping each component to its repository, what it enforces, its failure mode, and whether it is wired fail-open or fail-closed.
