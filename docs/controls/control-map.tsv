@@ -1,0 +1,3 @@
+framework	control_id	gate	title
+NIST-800-53r5	SA-17	docs	Developer Security and Privacy Architecture and Design
+NIST-800-53r5	SA-11	mutants	Developer Testing and Evaluation
